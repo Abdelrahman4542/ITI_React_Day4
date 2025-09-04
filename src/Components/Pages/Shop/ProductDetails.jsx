@@ -32,7 +32,7 @@ function ProductDetails() {
         fontFamily: "Arial, sans-serif",
       }}
     >
-      {/* صورة المنتج + باقي الصور */}
+      {}
       <div
         style={{
           display: "grid",
@@ -41,7 +41,7 @@ function ProductDetails() {
           alignItems: "start",
         }}
       >
-        {/* الصور */}
+        {}
         <div style={{ textAlign: "center" }}>
           <img
             src={product.thumbnail}
@@ -75,7 +75,7 @@ function ProductDetails() {
           )}
         </div>
 
-        {/* تفاصيل المنتج */}
+        {}
         <div>
           <h1 style={{ fontSize: "28px", marginBottom: "10px" }}>
             {product.title}

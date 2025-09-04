@@ -1,7 +1,7 @@
 import axios from "axios";
 import React, { useEffect, useState } from "react";
 import { NavLink } from "react-router-dom";
-import "./Sidebar.css"; // ملف CSS جديد
+import "./Sidebar.css"; 
 
 export default function Sidebar() {
   const [categories, setCategories] = useState([]);
